@@ -2,44 +2,62 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://zltc-cloud.net/</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-10-20</lastmod>
   </url>
   <url>
-    <loc>https://zltc-cloud.net/solutions.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://zltc-cloud.net/pathology.html</loc>
+    <lastmod>2026-10-20</lastmod>
   </url>
   <url>
-    <loc>https://zltc-cloud.net/products.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://zltc-cloud.net/monitoring.html</loc>
+    <lastmod>2026-10-20</lastmod>
   </url>
   <url>
-    <loc>https://zltc-cloud.net/case-studies.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://zltc-cloud.net/development.html</loc>
+    <lastmod>2026-10-20</lastmod>
+  </url>
+  <url>
+    <loc>https://zltc-cloud.net/cases/</loc>
+    <lastmod>2026-10-20</lastmod>
+  </url>
+  <url>
+    <loc>https://zltc-cloud.net/cases/pathology-medical-center.html</loc>
+    <lastmod>2026-10-20</lastmod>
+  </url>
+  <url>
+    <loc>https://zltc-cloud.net/cases/instrument-data-platform.html</loc>
+    <lastmod>2026-10-20</lastmod>
+  </url>
+  <url>
+    <loc>https://zltc-cloud.net/cases/pathology-system-upgrade.html</loc>
+    <lastmod>2026-10-20</lastmod>
+  </url>
+  <url>
+    <loc>https://zltc-cloud.net/cases/mobile-app.html</loc>
+    <lastmod>2026-10-20</lastmod>
+  </url>
+  <url>
+    <loc>https://zltc-cloud.net/cases/operations-dashboard.html</loc>
+    <lastmod>2026-10-20</lastmod>
+  </url>
+  <url>
+    <loc>https://zltc-cloud.net/cases/internal-system-rebuild.html</loc>
+    <lastmod>2026-10-20</lastmod>
   </url>
   <url>
     <loc>https://zltc-cloud.net/about.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-10-20</lastmod>
   </url>
   <url>
     <loc>https://zltc-cloud.net/contact.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-10-20</lastmod>
   </url>
   <url>
-    <loc>https://zltc-cloud.net/resources.html</loc>
-    <lastmod>2026-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://zltc-cloud.net/privacy-policy.html</loc>
+    <lastmod>2026-10-20</lastmod>
+  </url>
+  <url>
+    <loc>https://zltc-cloud.net/terms.html</loc>
+    <lastmod>2026-10-20</lastmod>
   </url>
 </urlset>

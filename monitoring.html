@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>病房生理監視數據平台｜湛盧科技</title>
+  <meta name="description" content="把病房床邊生理監視器的量測資料收進同一個系統，護理站看床位總覽，護理長看管理報表。用於資料彙整與管理，部署在醫院院內主機。">
+  <link rel="canonical" href="https://zltc-cloud.net/monitoring.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="湛盧科技">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:url" content="https://zltc-cloud.net/monitoring.html">
+  <meta property="og:title" content="病房生理監視數據平台｜湛盧科技">
+  <meta property="og:description" content="把病房床邊生理監視器的量測資料收進同一個系統，護理站看床位總覽，護理長看管理報表。用於資料彙整與管理，部署在醫院院內主機。">
+  <meta property="og:image" content="https://zltc-cloud.net/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#002C70">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/icons/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/img/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html" aria-label="湛盧科技 首頁">
+        <img src="assets/img/company-logos/logo-horizontal.png" alt="湛盧科技有限公司" width="148" height="42">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>選單
+      </button>
+      <nav class="nav" id="site-nav" aria-label="主要導覽">
+        <ul>
+        <li><a href="pathology.html">病理系統</a></li>
+        <li><a href="monitoring.html" aria-current="page">生理監視數據平台</a></li>
+        <li><a href="development.html">客製開發</a></li>
+        <li><a href="cases/index.html">案例</a></li>
+        <li><a href="about.html">關於</a></li>
+        </ul>
+        <a class="btn" href="contact.html">聯絡我們</a>
+      </nav>
+    </div>
+    <div class="progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main id="main">
+    <section class="page-head grid-bg" aria-labelledby="page-title">
+      <img class="page-head__deco" src="assets/img/brand/mark-light.svg" alt="" aria-hidden="true" width="360" height="360">
+      <div class="wrap page-head__grid">
+        <div>
+          <p class="label">產品 02</p>
+          <h1 id="page-title">病房生理監視數據平台</h1>
+          <p class="lede">把病房床邊生理監視器的量測資料收進同一個系統，給護理站和護理長使用。平台用於資料彙整與管理，不取代床邊監視器本身的功能。</p>
+        </div>
+          <aside class="page-head__card" aria-label="產品摘要">
+            <p class="page-head__card-title">產品摘要</p>
+            <dl>
+              <dt>使用者</dt><dd>護理站・護理長</dd>
+              <dt>用途</dt><dd>資料彙整與管理</dd>
+              <dt>部署</dt><dd>院內主機</dd>
+              <dt>介接</dt><dd>HL7 v2・FHIR</dd>
+            </dl>
+          </aside>
+      </div>
+    </section>
+    <div class="section section--white section--flush" style="padding-top:0">
+      <div class="wrap">
+        <div class="view-tabs" data-tabs>
+          <div class="view-tabs__list" role="tablist" aria-label="切換畫面">
+            <button type="button" role="tab" id="view-tab-1" aria-controls="view-panel-1" aria-selected="true">護理站：床位總覽</button>
+            <button type="button" role="tab" id="view-tab-2" aria-controls="view-panel-2" aria-selected="false">護理長：管理報表</button>
+          </div>
+          <div class="view-tabs__panel" role="tabpanel" id="view-panel-1" aria-labelledby="view-tab-1">
+            <figure class="fig">
+              <div class="fig__frame"><img src="assets/img/figures/ui-monitoring-ward.svg" alt="護理站床位總覽畫面示意：7A 病房十二床，每床顯示心率、血氧、血壓、呼吸、體溫的最新數值與量測時間，並標示連線中、設備離線或空床。" width="1200" height="760" fetchpriority="high"></div>
+              <figcaption><b>圖 1</b><span>護理站的床位總覽（介面示意，資料為虛構）</span></figcaption>
+            </figure>
+          </div>
+          <div class="view-tabs__panel" role="tabpanel" id="view-panel-2" aria-labelledby="view-tab-2">
+            <figure class="fig">
+              <div class="fig__frame"><img src="assets/img/figures/ui-monitoring-report.svg" alt="護理長管理報表畫面示意：顯示 2026 年 9 月各病房的量測筆數長條圖、監視器每日連線率折線圖，以及各病房的監視器台數、平均連線率、離線次數、量測筆數與空床日數。" width="1200" height="760" decoding="async"></div>
+              <figcaption><b>圖 2</b><span>護理長的管理報表（介面示意，資料為虛構）</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section class="section section--alt" id="users" aria-labelledby="users-title">
+      <div class="wrap split">
+        <div class="split__rail"><p class="label">使用者</p></div>
+        <div>
+          <h2 class="section-title" id="users-title">護理站看現在，護理長看統計</h2>
+          <div class="cols">
+            <div class="col col--rule">
+              <h3>護理站</h3>
+              <p>一個畫面看整個病房：每一床最新的量測數值、量測時間，以及設備是否連線。</p>
+            </div>
+            <div class="col col--rule">
+              <h3>護理長、管理者</h3>
+              <p>看量測紀錄，以及設備使用與連線情形的統計。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section section--white" id="dataflow" aria-labelledby="dataflow-title">
+      <div class="wrap split">
+        <div class="split__rail"><p class="label">資料流</p></div>
+        <div>
+          <h2 class="section-title" id="dataflow-title">從監視器到畫面，都在院內網路裡</h2>
+          <div class="prose"><p>收集服務讀取各台監視器輸出的資料，存進院內主機上的資料庫，再提供給護理站的畫面與管理報表。需要的話，也能以 HL7 v2 或 FHIR 提供給其他院內系統。</p></div>
+          <figure class="fig fig--wide">
+            <div class="fig__frame"><img src="assets/img/figures/diagram-monitoring-dataflow.svg" alt="資料流示意：在醫院內部網路中，不同廠牌的床邊生理監視器將資料送到收集服務，存入院內主機上的資料庫，再提供給護理站床位總覽、護理長管理報表，以及透過 HL7 v2 或 FHIR 提供給其他院內系統。" width="1200" height="500" decoding="async"></div>
+            <figcaption><b>圖 3</b><span>資料流示意</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="scope" aria-labelledby="scope-title">
+      <div class="wrap split">
+        <div class="split__rail"><p class="label">使用範圍</p></div>
+        <div>
+          <h2 class="section-title" id="scope-title">先說清楚它不做什麼</h2>
+          <p class="note">這個平台做的是資料彙整與管理：把量測資料集中、整理、呈現。它不做診斷判讀，也不取代床邊監視器本身的功能；臨床判斷仍以床邊設備與醫護人員為準。</p>
+        </div>
+      </div>
+    </section>
+    <section class="section section--white" id="security" aria-labelledby="security-title">
+      <div class="wrap split">
+        <div class="split__rail"><p class="label">部署與資安</p></div>
+        <div>
+          <h2 class="section-title" id="security-title">系統放在醫院裡</h2>
+          <ul class="keyfacts ruled">
+            <li><span class="keyfacts__k">部署</span><strong>院內主機</strong><p>系統裝在醫院自己的主機上，資料不出院。</p></li>
+            <li><span class="keyfacts__k">資安</span><strong>通過院方檢測</strong><p>系統通過醫院的資安檢測，並配合院方稽核，依要求提供文件與修正。</p></li>
+            <li><span class="keyfacts__k">原始碼</span><strong>一律交付</strong><p>交付時，原始碼一併移交給院方。</p></li>
+            <li><span class="keyfacts__k">維護</span><strong>年度合約</strong><p>服務時間週一至週五 09:00–18:00，合約客戶在下班時間另有緊急聯絡管道。</p></li>
+          </ul>
+          <p style="margin-top:28px"><a class="arrow-link" href="about.html#rules">導入與合作方式</a></p>
+        </div>
+      </div>
+    </section>
+    <section class="section section--alt" id="cases" aria-labelledby="cases-title">
+      <div class="wrap split">
+        <div class="split__rail"><p class="label">相關案例</p></div>
+        <div>
+          <h2 class="section-title" id="cases-title">做過的儀器數據案子</h2>
+          <ul class="case-list ruled">
+            <li>
+              <a class="case-row" href="cases/instrument-data-platform.html">
+                <h3>醫療儀器數據監控平台</h3>
+                <p>各儀器數據分散、格式不一。統一收集後，在同一處查看設備狀態與使用情形。</p>
+                <span class="case-row__go" aria-hidden="true">→</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="section section--white" id="faq" aria-labelledby="faq-title">
+      <div class="wrap split">
+        <div class="split__rail"><p class="label">常見問題</p></div>
+        <div>
+          <h2 class="section-title" id="faq-title">護理部與資訊室常問的幾件事</h2>
+          <div class="faq ruled">
+            <details>
+              <summary>支援哪些廠牌的監視器？</summary>
+              <div class="faq__answer"><p>要看設備怎麼輸出資料。訪談時我們會先確認貴院各廠牌、型號的輸出方式，再評估怎麼接。</p></div>
+            </details>
+            <details>
+              <summary>資料存在哪裡？</summary>
+              <div class="faq__answer"><p>院內主機上的資料庫，不放雲端。</p></div>
+            </details>
+            <details>
+              <summary>會取代監視器的功能嗎？</summary>
+              <div class="faq__answer"><p>不會。平台用於資料彙整與管理，床邊監視器照原本的方式使用。</p></div>
+            </details>
+            <details>
+              <summary>上線後誰來維護？</summary>
+              <div class="faq__answer"><p>上線後以年度維護合約服務。服務時間是週一至週五 09:00–18:00，合約客戶在下班時間另有緊急聯絡管道。</p></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="closing grid-bg" aria-labelledby="closing-title">
+      <div class="wrap split">
+        <div class="split__rail"><p class="label">聯絡</p></div>
+        <div>
+          <h2 id="closing-title">想先聊聊需求，直接寫信就可以</h2>
+          <div class="closing__mail-row">
+            <a class="closing__mail" href="mailto:contact@zltc-cloud.net">contact@zltc-cloud.net</a>
+            <button class="copy-btn" type="button" data-copy="contact@zltc-cloud.net" hidden>複製信箱</button>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--arrow" href="contact.html">填寫聯絡表單</a>
+            <span class="muted small">服務時間 週一至週五 09:00–18:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img class="site-footer__geo" src="assets/img/brand/mark-geometry.svg" alt="" aria-hidden="true" width="360" height="360">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <img src="assets/img/company-logos/logo-white-horizontal.png" alt="湛盧科技有限公司" width="200" height="57" loading="lazy">
+          <p>病理系統、病房生理監視數據平台，以及醫療相關的客製系統與 App 開發。</p>
+        </div>
+        <div>
+          <h2>頁面</h2>
+          <ul>
+            <li><a href="pathology.html">病理系統</a></li>
+            <li><a href="monitoring.html">生理監視數據平台</a></li>
+            <li><a href="development.html">客製開發</a></li>
+            <li><a href="cases/index.html">案例</a></li>
+            <li><a href="about.html">關於</a></li>
+            <li><a href="contact.html">聯絡我們</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>聯絡</h2>
+          <dl>
+            <dt>信箱</dt><dd><a href="mailto:contact@zltc-cloud.net">contact@zltc-cloud.net</a></dd>
+            <dt>地點</dt><dd>高雄市左營區</dd>
+            <dt>時間</dt><dd>週一至週五 09:00–18:00</dd>
+            <dt>統編</dt><dd>93590092</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© <span data-year>2026</span> 湛盧科技有限公司 Zhan-Lu Technology Co., Ltd.</span>
+        <ul>
+          <li><a href="privacy-policy.html">隱私政策</a></li>
+          <li><a href="terms.html">服務條款</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

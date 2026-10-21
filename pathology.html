@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>病理系統｜湛盧科技</title>
+  <meta name="description" content="湛盧科技的病理系統涵蓋組織病理、細胞病理、免疫染色與分子病理，部署在醫院院內主機，以 HL7 v2、FHIR 與 HIS、LIS 介接。">
+  <link rel="canonical" href="https://zltc-cloud.net/pathology.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="湛盧科技">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:url" content="https://zltc-cloud.net/pathology.html">
+  <meta property="og:title" content="病理系統｜湛盧科技">
+  <meta property="og:description" content="湛盧科技的病理系統涵蓋組織病理、細胞病理、免疫染色與分子病理，部署在醫院院內主機，以 HL7 v2、FHIR 與 HIS、LIS 介接。">
+  <meta property="og:image" content="https://zltc-cloud.net/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#002C70">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/icons/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/img/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html" aria-label="湛盧科技 首頁">
+        <img src="assets/img/company-logos/logo-horizontal.png" alt="湛盧科技有限公司" width="148" height="42">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>選單
+      </button>
+      <nav class="nav" id="site-nav" aria-label="主要導覽">
+        <ul>
+        <li><a href="pathology.html" aria-current="page">病理系統</a></li>
+        <li><a href="monitoring.html">生理監視數據平台</a></li>
+        <li><a href="development.html">客製開發</a></li>
+        <li><a href="cases/index.html">案例</a></li>
+        <li><a href="about.html">關於</a></li>
+        </ul>
+        <a class="btn" href="contact.html">聯絡我們</a>
+      </nav>
+    </div>
+    <div class="progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main id="main">
+    <section class="page-head grid-bg" aria-labelledby="page-title">
+      <img class="page-head__deco" src="assets/img/brand/mark-light.svg" alt="" aria-hidden="true" width="360" height="360">
+      <div class="wrap page-head__grid">
+        <div>
+          <p class="label">產品 01</p>
+          <h1 id="page-title">病理系統</h1>
+          <p class="lede">給病理科使用的資訊系統，涵蓋組織病理、細胞病理、免疫染色與分子病理。系統裝在醫院自己的主機，透過 HL7 v2 或 FHIR 與院內的 HIS、LIS 交換醫囑和報告。</p>
+        </div>
+          <aside class="page-head__card" aria-label="產品摘要">
+            <p class="page-head__card-title">產品摘要</p>
+            <dl>
+              <dt>適用</dt><dd>病理科</dd>
+              <dt>作業</dt><dd>組織・細胞・免疫染色・分子</dd>
+              <dt>部署</dt><dd>院內主機</dd>
+              <dt>介接</dt><dd>HL7 v2・FHIR</dd>
+            </dl>
+          </aside>
+      </div>
+    </section>
+    <div class="section section--white section--flush" style="padding-top:0">
+      <div class="wrap">
+        <figure class="fig">
+          <div class="fig__frame"><img src="assets/img/figures/ui-pathology-worklist.svg" alt="病理系統工作清單畫面示意：上方可依組織病理、細胞病理、免疫染色與分子病理篩選，表格列出病理號、類別、送檢科別、進度、目前站別、收件時間與狀態。" width="1200" height="760" fetchpriority="high"></div>
+          <figcaption><b>圖 1</b><span>工作清單（介面示意，資料為虛構）。實際畫面依各院流程調整。</span></figcaption>
+        </figure>
+      </div>
+    </div>
+    <section class="section section--alt" id="scope" aria-labelledby="scope-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="split__rail"><p class="label">涵蓋的作業</p></div>
+          <div>
+            <h2 class="section-title" id="scope-title">三類病理作業，各走各的站別</h2>
+            <div class="lede" style="margin-top:16px">組織病理、細胞病理、免疫染色與分子病理的流程不一樣，系統依各自的站別設計。</div>
+          </div>
+        </div>
+        <div class="explorer" data-tabs data-explorer>
+          <div class="explorer__tabs" role="tablist" aria-label="病理作業類別">
+            <button type="button" role="tab" id="ex-tab-1" aria-controls="ex-panel-1" aria-selected="true">組織病理</button>
+            <button type="button" role="tab" id="ex-tab-2" aria-controls="ex-panel-2" aria-selected="false">細胞病理</button>
+            <button type="button" role="tab" id="ex-tab-3" aria-controls="ex-panel-3" aria-selected="false">免疫染色／分子病理</button>
+          </div>
+          <div class="explorer__flow">
+            <div class="explorer__end">HIS／LIS<small>醫囑進來</small></div>
+            <div>
+                <div class="explorer__panel" role="tabpanel" id="ex-panel-1" aria-labelledby="ex-tab-1">
+                  <p class="explorer__panel-title">組織病理</p>
+                  <ol class="explorer__steps" style="--n:7">
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">01</span><span><span class="explorer__name">收件</span><span class="explorer__text">核對檢體與申請單，編上病理號。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">02</span><span><span class="explorer__name">取材</span><span class="explorer__text">病理醫師檢視檢體，切取要做切片的組織。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">03</span><span><span class="explorer__name">脫水・包埋</span><span class="explorer__text">組織經脫水、浸蠟，包埋成蠟塊。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">04</span><span><span class="explorer__name">切片</span><span class="explorer__text">把蠟塊切成薄片，貼上玻片。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">05</span><span><span class="explorer__name">染色</span><span class="explorer__text">玻片染色、封片後送交判讀。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">06</span><span><span class="explorer__name">判讀</span><span class="explorer__text">病理醫師在顯微鏡下判讀，需要時開立加做。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">07</span><span><span class="explorer__name">發報告</span><span class="explorer__text">報告完成後發出，結果回到 HIS／LIS。</span></span></button></li>
+                  </ol>
+                </div>
+                <div class="explorer__panel" role="tabpanel" id="ex-panel-2" aria-labelledby="ex-tab-2">
+                  <p class="explorer__panel-title">細胞病理</p>
+                  <ol class="explorer__steps" style="--n:6">
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">01</span><span><span class="explorer__name">收件</span><span class="explorer__text">核對檢體與申請單，編上病理號。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">02</span><span><span class="explorer__name">製片</span><span class="explorer__text">依檢體種類做抹片或液基製片。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">03</span><span><span class="explorer__name">染色</span><span class="explorer__text">玻片染色、封片。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">04</span><span><span class="explorer__name">初篩</span><span class="explorer__text">細胞醫檢師先行篩檢。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">05</span><span><span class="explorer__name">判讀</span><span class="explorer__text">病理醫師複閱並判讀。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">06</span><span><span class="explorer__name">發報告</span><span class="explorer__text">報告完成後發出，結果回到 HIS／LIS。</span></span></button></li>
+                  </ol>
+                </div>
+                <div class="explorer__panel" role="tabpanel" id="ex-panel-3" aria-labelledby="ex-tab-3">
+                  <p class="explorer__panel-title">免疫染色／分子病理</p>
+                  <ol class="explorer__steps" style="--n:5">
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">01</span><span><span class="explorer__name">加做申請</span><span class="explorer__text">判讀時需要進一步檢查，開立加做項目。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">02</span><span><span class="explorer__name">切片／取材</span><span class="explorer__text">從原本的蠟塊切片，或取組織做檢測。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">03</span><span><span class="explorer__name">染色／檢測</span><span class="explorer__text">進行免疫染色或分子檢測。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">04</span><span><span class="explorer__name">判讀</span><span class="explorer__text">病理醫師判讀染色或檢測的結果。</span></span></button></li>
+                    <li><button class="explorer__step" type="button"><span class="explorer__dot">05</span><span><span class="explorer__name">補充報告</span><span class="explorer__text">結果以補充報告發出。</span></span></button></li>
+                  </ol>
+                </div>
+            </div>
+            <div class="explorer__end">HIS／LIS<small>報告回去</small></div>
+          </div>
+          <p class="explorer__desc" aria-live="polite"></p>
+          <p class="explorer__note">一般流程示意。點任一站可以看說明；實際站別與名稱，會在訪談時依貴院作業確認。</p>
+        </div>
+      </div>
+    </section>
+    <section class="section section--white" id="integration" aria-labelledby="integration-title">
+      <div class="wrap split">
+        <div class="split__rail"><p class="label">介接</p></div>
+        <div>
+          <h2 class="section-title" id="integration-title">和院內系統怎麼接</h2>
+          <dl class="spec ruled">
+            <dt>HL7 v2</dt>
+            <dd><p>與 HIS、LIS 交換醫囑與報告。</p></dd>
+            <dt>FHIR</dt>
+            <dd><p>院內系統支援 FHIR 時使用。</p></dd>
+            <dt>資料庫直連／自訂 API</dt>
+            <dd><p>舊系統沒有標準介面時，依院內既有系統另寫介接。</p></dd>
+          </dl>
+          <p class="muted" style="margin-top:20px">實際用哪一種，要看貴院現有的系統。訪談時我們會先和資訊室確認。</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="security" aria-labelledby="security-title">
+      <div class="wrap split">
+        <div class="split__rail"><p class="label">部署與資安</p></div>
+        <div>
+          <h2 class="section-title" id="security-title">系統放在醫院裡</h2>
+          <ul class="keyfacts ruled">
+            <li><span class="keyfacts__k">部署</span><strong>院內主機</strong><p>系統裝在醫院自己的主機上，資料不出院。</p></li>
+            <li><span class="keyfacts__k">資安</span><strong>通過院方檢測</strong><p>系統通過醫院的資安檢測，並配合院方稽核，依要求提供文件與修正。</p></li>
+            <li><span class="keyfacts__k">原始碼</span><strong>一律交付</strong><p>交付時，原始碼一併移交給院方。</p></li>
+            <li><span class="keyfacts__k">維護</span><strong>年度合約</strong><p>服務時間週一至週五 09:00–18:00，合約客戶在下班時間另有緊急聯絡管道。</p></li>
+          </ul>
+          <p style="margin-top:28px"><a class="arrow-link" href="about.html#rules">導入與合作方式</a></p>
+        </div>
+      </div>
+    </section>
+    <section class="section section--alt" id="cases" aria-labelledby="cases-title">
+      <div class="wrap split">
+        <div class="split__rail"><p class="label">相關案例</p></div>
+        <div>
+          <h2 class="section-title" id="cases-title">做過的病理系統案子</h2>
+          <ul class="case-list ruled">
+            <li>
+              <a class="case-row" href="cases/pathology-medical-center.html">
+                <h3>醫學中心病理資訊系統導入</h3>
+                <p>病理科照常作業，新系統分階段上線，並接上院內 HIS 與 LIS。</p>
+                <span class="case-row__go" aria-hidden="true">→</span>
+              </a>
+            </li>
+            <li>
+              <a class="case-row" href="cases/pathology-system-upgrade.html">
+                <h3>區域醫院病理系統升級</h3>
+                <p>舊系統老舊、難以擴充。以模組化方式分批替換，保留使用者熟悉的操作。</p>
+                <span class="case-row__go" aria-hidden="true">→</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="section section--white" id="faq" aria-labelledby="faq-title">
+      <div class="wrap split">
+        <div class="split__rail"><p class="label">常見問題</p></div>
+        <div>
+          <h2 class="section-title" id="faq-title">病理科常問的幾件事</h2>
+          <div class="faq ruled">
+            <details>
+              <summary>我們已經有舊的病理系統，可以換嗎？</summary>
+              <div class="faq__answer"><p>可以。我們做過區域醫院的病理系統升級：保留使用者熟悉的操作方式，一次換一部分，其餘照常運作。<a href="cases/pathology-system-upgrade.html">看這個案例</a>。</p></div>
+            </details>
+            <details>
+              <summary>資料會放到雲端嗎？</summary>
+              <div class="faq__answer"><p>不會。系統裝在醫院自己的主機上。</p></div>
+            </details>
+            <details>
+              <summary>能和我們的 HIS、LIS 串接嗎？</summary>
+              <div class="faq__answer"><p>可以。我們支援 HL7 v2 與 FHIR；沒有標準介面的舊系統，可以用資料庫直連或另寫 API。實際做法要看貴院的系統，訪談時會確認。</p></div>
+            </details>
+            <details>
+              <summary>費用怎麼算？</summary>
+              <div class="faq__answer"><p>依需求報價。訪談了解流程與介接範圍之後，我們再提出報價。</p></div>
+            </details>
+            <details>
+              <summary>上線後誰來維護？</summary>
+              <div class="faq__answer"><p>上線後以年度維護合約服務。服務時間是週一至週五 09:00–18:00，合約客戶在下班時間另有緊急聯絡管道。</p></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="closing grid-bg" aria-labelledby="closing-title">
+      <div class="wrap split">
+        <div class="split__rail"><p class="label">聯絡</p></div>
+        <div>
+          <h2 id="closing-title">想先聊聊需求，直接寫信就可以</h2>
+          <div class="closing__mail-row">
+            <a class="closing__mail" href="mailto:contact@zltc-cloud.net">contact@zltc-cloud.net</a>
+            <button class="copy-btn" type="button" data-copy="contact@zltc-cloud.net" hidden>複製信箱</button>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--arrow" href="contact.html">填寫聯絡表單</a>
+            <span class="muted small">服務時間 週一至週五 09:00–18:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img class="site-footer__geo" src="assets/img/brand/mark-geometry.svg" alt="" aria-hidden="true" width="360" height="360">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <img src="assets/img/company-logos/logo-white-horizontal.png" alt="湛盧科技有限公司" width="200" height="57" loading="lazy">
+          <p>病理系統、病房生理監視數據平台，以及醫療相關的客製系統與 App 開發。</p>
+        </div>
+        <div>
+          <h2>頁面</h2>
+          <ul>
+            <li><a href="pathology.html">病理系統</a></li>
+            <li><a href="monitoring.html">生理監視數據平台</a></li>
+            <li><a href="development.html">客製開發</a></li>
+            <li><a href="cases/index.html">案例</a></li>
+            <li><a href="about.html">關於</a></li>
+            <li><a href="contact.html">聯絡我們</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>聯絡</h2>
+          <dl>
+            <dt>信箱</dt><dd><a href="mailto:contact@zltc-cloud.net">contact@zltc-cloud.net</a></dd>
+            <dt>地點</dt><dd>高雄市左營區</dd>
+            <dt>時間</dt><dd>週一至週五 09:00–18:00</dd>
+            <dt>統編</dt><dd>93590092</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© <span data-year>2026</span> 湛盧科技有限公司 Zhan-Lu Technology Co., Ltd.</span>
+        <ul>
+          <li><a href="privacy-policy.html">隱私政策</a></li>
+          <li><a href="terms.html">服務條款</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

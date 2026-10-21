@@ -1,24 +1,20 @@
-# Image Assets
+# 圖片資源
 
-此資料夾用於存放網站圖片資源。
+| 資料夾／檔案 | 內容 |
+|---|---|
+| `company-logos/` | VI 原始 Logo 與色票（`logos-swatches.jpg`）。不要改動 |
+| `figures/` | 介面示意圖與流程圖（SVG）。介面圖中的資料都是虛構的，畫面右下角標有「介面示意・資料為虛構」 |
+| `brand/mark-geometry.svg` | 頁尾使用的品牌幾何圖形，取自 Logo 的斜線與倒三角 |
+| `icons/` | favicon（16／32／48）、`favicon.ico`、Apple touch icon（180）、512 圖示（結構化資料用） |
+| `og-image.png` | 社群分享預覽圖，1200×630 |
 
-## 必要檔案（請替換）
+## 圖片原則
 
-### Favicon 相關
-- `favicon-16x16.png` - 16x16 像素
-- `favicon-32x32.png` - 32x32 像素
-- `apple-touch-icon.png` - 180x180 像素
+- 每張圖要能說明一件事：系統畫面、資料怎麼流、作業有哪些站。不放裝飾插圖、圖庫照或 AI 生成圖。
+- 介面圖一律用虛構資料，不得出現真實病患、病歷號或院所資訊。
+- 顏色只用 VI 色票：深藍 `#002C70`、天藍 `#31B9E4`、墨黑 `#231815`、灰 `#CDCECE`、薄荷 `#84CCCC`。
+- 天藍在白底上對比不足，不能拿來排文字。
 
-### Open Graph 圖片
-- `og-image.png` - 建議 1200x630 像素，用於社群分享預覽
+## 修改圖表
 
-## Favicon 產生工具
-
-推薦使用以下工具產生完整的 favicon 套件：
-- [RealFaviconGenerator](https://realfavicongenerator.net/)
-- [Favicon.io](https://favicon.io/)
-
-## 子資料夾
-
-- `clients/` - 客戶 Logo
-- `mockups/` - 產品截圖與示意圖
+SVG 是純文字檔，可以直接用文字編輯器修改文字與數字。改完請在瀏覽器打開確認版面沒有跑掉。

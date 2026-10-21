@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>院內系統整合與重構｜案例｜湛盧科技</title>
+  <meta name="description" content="流程分散在多個工具、資料不一致。我們在不中斷營運的情況下，分批換成一個系統。">
+  <link rel="canonical" href="https://zltc-cloud.net/cases/internal-system-rebuild.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="湛盧科技">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:url" content="https://zltc-cloud.net/cases/internal-system-rebuild.html">
+  <meta property="og:title" content="院內系統整合與重構｜案例｜湛盧科技">
+  <meta property="og:description" content="流程分散在多個工具、資料不一致。我們在不中斷營運的情況下，分批換成一個系統。">
+  <meta property="og:image" content="https://zltc-cloud.net/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#002C70">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/img/icons/favicon-16.png">
+  <link rel="apple-touch-icon" href="../assets/img/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="../index.html" aria-label="湛盧科技 首頁">
+        <img src="../assets/img/company-logos/logo-horizontal.png" alt="湛盧科技有限公司" width="148" height="42">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>選單
+      </button>
+      <nav class="nav" id="site-nav" aria-label="主要導覽">
+        <ul>
+        <li><a href="../pathology.html">病理系統</a></li>
+        <li><a href="../monitoring.html">生理監視數據平台</a></li>
+        <li><a href="../development.html">客製開發</a></li>
+        <li><a href="../cases/index.html" aria-current="page">案例</a></li>
+        <li><a href="../about.html">關於</a></li>
+        </ul>
+        <a class="btn" href="../contact.html">聯絡我們</a>
+      </nav>
+    </div>
+    <div class="progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main id="main">
+    <section class="page-head grid-bg" aria-labelledby="page-title">
+      <img class="page-head__deco" src="../assets/img/brand/mark-light.svg" alt="" aria-hidden="true" width="360" height="360">
+      <div class="wrap page-head__grid">
+        <div>
+          <p class="breadcrumb"><a href="index.html">案例</a>　／　客製開發</p>
+          <p class="label">客製開發</p>
+          <h1 id="page-title">院內系統整合與重構</h1>
+          <p class="lede">流程分散在多個工具、資料不一致。我們在不中斷營運的情況下，分批換成一個系統。</p>
+        </div>
+          <aside class="page-head__card" aria-label="案例摘要">
+            <p class="page-head__card-title">案例摘要</p>
+            <dl>
+              <dt>客戶</dt><dd>醫療相關機構（不公開名稱）</dd>
+              <dt>類別</dt><dd>客製開發</dd>
+              <dt>技術</dt><dd>系統重構、流程自動化、角色權限</dd>
+            </dl>
+          </aside>
+      </div>
+    </section>
+    <section class="section section--alt" aria-label="案例內容">
+      <div class="wrap">
+        <div class="case-body">
+          <h2>原本的情況</h2>
+          <div class="prose"><p>客戶原本的內部作業分散在多個工具，流程重複，資料一致性不足，影響跨部門協作。</p></div>
+        </div>
+        <div class="case-body">
+          <h2>難處</h2>
+          <div class="prose"><p>營運不能中斷。要在這個前提下完成流程盤點、資料整併與核心功能重構，同時控制時程與風險。</p></div>
+        </div>
+        <div class="case-body">
+          <h2>做法</h2>
+          <div class="prose"><p>分階段導入：先完成最常用的流程，再逐步整合角色權限、報表與通知。每一批都經過迭代驗收，依回饋調整使用體驗。</p></div>
+        </div>
+        <div class="case-body">
+          <div></div>
+          <div>
+            <figure class="fig fig--wide">
+              <div class="fig__frame"><img src="../assets/img/figures/case-internal-rebuild.svg" alt="整合示意：原本四個部門各自使用不同工具、流程重複；整合後成為一個內部系統，依序上線高頻流程、角色權限、報表與通知。" width="1200" height="470" decoding="async"></div>
+              <figcaption><b>圖 1</b><span>從多個工具整合成一個系統（示意）</span></figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="case-body">
+          <h2>結果</h2>
+          <div class="prose"><p>系統如期上線，關鍵流程的處理時間縮短，跨部門的資料一致性與追蹤能力明顯改善。</p></div>
+        </div>
+        <div class="case-body">
+          <h2>用到的技術</h2>
+          <ul class="tags">
+            <li>系統重構</li>
+            <li>流程自動化</li>
+            <li>角色權限</li>
+            <li>報表整合</li>
+            <li>跨平台部署</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="section section--white" aria-labelledby="more-title">
+      <div class="wrap split">
+        <div class="split__rail"><p class="label">其他案例</p></div>
+        <div>
+          <h2 class="visually-hidden" id="more-title">其他案例</h2>
+          <nav class="case-nav" aria-label="其他案例">
+            <a href="mobile-app.html"><span>客製開發</span><strong>跨平台行動 App 開發</strong></a>
+            <a href="operations-dashboard.html"><span>客製開發</span><strong>營運績效儀表板</strong></a>
+            <a href="pathology-medical-center.html"><span>病理系統</span><strong>醫學中心病理資訊系統導入</strong></a>
+          </nav>
+          <p style="margin-top:28px"><a class="arrow-link" href="index.html">全部案例</a></p>
+        </div>
+      </div>
+    </section>
+    <section class="closing grid-bg" aria-labelledby="closing-title">
+      <div class="wrap split">
+        <div class="split__rail"><p class="label">聯絡</p></div>
+        <div>
+          <h2 id="closing-title">想先聊聊需求，直接寫信就可以</h2>
+          <div class="closing__mail-row">
+            <a class="closing__mail" href="mailto:contact@zltc-cloud.net">contact@zltc-cloud.net</a>
+            <button class="copy-btn" type="button" data-copy="contact@zltc-cloud.net" hidden>複製信箱</button>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--arrow" href="../contact.html">填寫聯絡表單</a>
+            <span class="muted small">服務時間 週一至週五 09:00–18:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img class="site-footer__geo" src="../assets/img/brand/mark-geometry.svg" alt="" aria-hidden="true" width="360" height="360">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <img src="../assets/img/company-logos/logo-white-horizontal.png" alt="湛盧科技有限公司" width="200" height="57" loading="lazy">
+          <p>病理系統、病房生理監視數據平台，以及醫療相關的客製系統與 App 開發。</p>
+        </div>
+        <div>
+          <h2>頁面</h2>
+          <ul>
+            <li><a href="../pathology.html">病理系統</a></li>
+            <li><a href="../monitoring.html">生理監視數據平台</a></li>
+            <li><a href="../development.html">客製開發</a></li>
+            <li><a href="../cases/index.html">案例</a></li>
+            <li><a href="../about.html">關於</a></li>
+            <li><a href="../contact.html">聯絡我們</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>聯絡</h2>
+          <dl>
+            <dt>信箱</dt><dd><a href="mailto:contact@zltc-cloud.net">contact@zltc-cloud.net</a></dd>
+            <dt>地點</dt><dd>高雄市左營區</dd>
+            <dt>時間</dt><dd>週一至週五 09:00–18:00</dd>
+            <dt>統編</dt><dd>93590092</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© <span data-year>2026</span> 湛盧科技有限公司 Zhan-Lu Technology Co., Ltd.</span>
+        <ul>
+          <li><a href="../privacy-policy.html">隱私政策</a></li>
+          <li><a href="../terms.html">服務條款</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

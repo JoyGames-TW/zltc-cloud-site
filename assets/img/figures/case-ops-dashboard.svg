@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470">
+<defs><style>
+text{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sans-serif;fill:#231815}
+.m{font-family:'IBM Plex Mono',Consolas,'SF Mono',Menlo,monospace}
+.mu{fill:#69635E}
+.nv{fill:#002C70}
+.wh{fill:#fff}
+.b{font-weight:700}
+.md{font-weight:500}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{opacity:.7;transform:scale(1)}75%,100%{opacity:0;transform:scale(2.4)}}
+.flow{stroke-dasharray:7 7;animation:flow 1.1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-14}}
+.swap-b{opacity:0}
+.swap-a{animation:swapA 9s steps(1,end) infinite}
+.swap-b{animation:swapB 9s steps(1,end) infinite}
+@keyframes swapA{0%,49.9%{opacity:1}50%,100%{opacity:0}}
+@keyframes swapB{0%,49.9%{opacity:0}50%,100%{opacity:1}}
+.blink{animation:blink 1.1s steps(1,end) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#002C70"/></marker>
+<marker id="ahs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#31B9E4"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#69635E"/></marker>
+</defs>
+<rect x="0.0" y="0.0" width="1200.0" height="470.0" fill="#fff"/>
+<rect x="60.0" y="70.0" width="180.0" height="54.0" fill="#fff" stroke="#002C70" stroke-width="1.5" rx="3"/>
+<text x="150.0" y="101.1" font-size="14" class="md" text-anchor="middle" style="fill:#231815">來源系統 1</text>
+<path d="M242 97 H300 V230 H356" fill="none" stroke="#002C70" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)" class="flow"/>
+<rect x="60.0" y="152.0" width="180.0" height="54.0" fill="#fff" stroke="#002C70" stroke-width="1.5" rx="3"/>
+<text x="150.0" y="183.1" font-size="14" class="md" text-anchor="middle" style="fill:#231815">來源系統 2</text>
+<path d="M242 179 H300 V230 H356" fill="none" stroke="#002C70" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)" class="flow"/>
+<rect x="60.0" y="234.0" width="180.0" height="54.0" fill="#fff" stroke="#002C70" stroke-width="1.5" rx="3"/>
+<text x="150.0" y="265.1" font-size="14" class="md" text-anchor="middle" style="fill:#231815">來源系統 3</text>
+<path d="M242 261 H300 V230 H356" fill="none" stroke="#002C70" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)" class="flow"/>
+<rect x="60.0" y="316.0" width="180.0" height="54.0" fill="#fff" stroke="#002C70" stroke-width="1.5" rx="3"/>
+<text x="150.0" y="347.1" font-size="14" class="md" text-anchor="middle" style="fill:#231815">來源系統 4</text>
+<path d="M242 343 H300 V230 H356" fill="none" stroke="#002C70" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)" class="flow"/>
+<rect x="360.0" y="150.0" width="210.0" height="160.0" fill="#DDF2FA" stroke="#002C70" stroke-width="1.5" rx="3"/>
+<text x="465.0" y="225.3" font-size="16" class="md" text-anchor="middle" style="fill:#231815">資料整合層</text>
+<text x="465.0" y="246.7" font-size="12.5" text-anchor="middle" style="fill:#69635E">統一處理各來源資料</text>
+<rect x="700.0" y="60.0" width="440.0" height="96.0" fill="#fff" stroke="#002C70" stroke-width="1.5" rx="3"/>
+<text x="724.0" y="102.0" font-size="16" class="md">管理者</text>
+<text x="724.0" y="128.0" font-size="13" class="mu">整體營運指標</text>
+<path d="M1030 122 l16 -10 l16 6 l16 -18 l16 8 l16 -14" fill="none" stroke="#002C70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1030.0" y1="132.0" x2="1114.0" y2="132.0" stroke="#CDCECE" stroke-width="1"/>
+<path d="M572 230 H640 V108 H696" fill="none" stroke="#002C70" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)" class="flow"/>
+<rect x="700.0" y="180.0" width="440.0" height="96.0" fill="#fff" stroke="#002C70" stroke-width="1.5" rx="3"/>
+<text x="724.0" y="222.0" font-size="16" class="md">部門主管</text>
+<text x="724.0" y="248.0" font-size="13" class="mu">部門別指標</text>
+<rect x="1030.0" y="224.0" width="10.0" height="28.0" fill="#31B9E4"/>
+<rect x="1046.0" y="212.0" width="10.0" height="40.0" fill="#31B9E4"/>
+<rect x="1062.0" y="230.0" width="10.0" height="22.0" fill="#31B9E4"/>
+<rect x="1078.0" y="206.0" width="10.0" height="46.0" fill="#31B9E4"/>
+<rect x="1094.0" y="218.0" width="10.0" height="34.0" fill="#31B9E4"/>
+<path d="M572 230 H640 V228 H696" fill="none" stroke="#002C70" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)" class="flow"/>
+<rect x="700.0" y="300.0" width="440.0" height="96.0" fill="#fff" stroke="#002C70" stroke-width="1.5" rx="3"/>
+<text x="724.0" y="342.0" font-size="16" class="md">承辦人員</text>
+<text x="724.0" y="368.0" font-size="13" class="mu">明細與清單</text>
+<line x1="1030.0" y1="332.0" x2="1114.0" y2="332.0" stroke="#002C70" stroke-width="2"/>
+<line x1="1030.0" y1="344.0" x2="1114.0" y2="344.0" stroke="#CDCECE" stroke-width="1"/>
+<line x1="1030.0" y1="356.0" x2="1114.0" y2="356.0" stroke="#CDCECE" stroke-width="1"/>
+<line x1="1030.0" y1="368.0" x2="1114.0" y2="368.0" stroke="#CDCECE" stroke-width="1"/>
+<path d="M572 230 H640 V348 H696" fill="none" stroke="#002C70" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)" class="flow"/>
+<text x="60.0" y="444.0" font-size="13" class="mu">不同角色看到的層級不同，可以從總覽往下查到明細</text>
+</svg>

@@ -1,238 +1,61 @@
-# 湛盧科技企業官網 | ZLTC Corporate Website
+# 湛盧科技官網
 
-湛盧科技有限公司 (Zhan-Lu Technology Co., Ltd.) 企業官網 - 可直接部署到 GitHub Pages 的靜態網站。
+湛盧科技有限公司（Zhan-Lu Technology Co., Ltd.）的官網，網址 https://zltc-cloud.net 。純 HTML／CSS，沒有建置步驟，直接由 GitHub Pages 從 `main` 分支發佈。
 
-## 📋 專案概述
+## 頁面
 
-這是一個純靜態的企業官網，使用 Bootstrap 5 + Vanilla JavaScript 建構，無需任何後端服務即可運行。
+| 檔案 | 內容 |
+|---|---|
+| `index.html` | 首頁 |
+| `pathology.html` | 病理系統 |
+| `monitoring.html` | 病房生理監視數據平台 |
+| `development.html` | 客製開發（院內系統、報表、App、接手舊系統） |
+| `cases/index.html` | 案例總覽 |
+| `cases/*.html` | 六個案例，各一頁 |
+| `about.html` | 關於、做事的規則、公司資料 |
+| `contact.html` | 聯絡表單（Formspree `xnjjnbvk`） |
+| `privacy-policy.html`、`terms.html` | 隱私政策、服務條款 |
+| `404.html` | 找不到頁面（GitHub Pages 會自動使用） |
+| `solutions.html`、`products.html`、`resources.html`、`case-studies.html` | 舊網址的轉址頁，保留讓舊連結不失效 |
+| `bubble-fusion/privacy/` | App 隱私權政策頁（應用程式商店上架用）。**不要移動或改名** |
 
-### 特色
+## 修改共用區塊
 
-- ✅ 純靜態網站 (HTML/CSS/JS)
-- ✅ 響應式設計 (RWD)
-- ✅ SEO 優化 (meta tags, Open Graph, sitemap, robots.txt)
-- ✅ 高質感醫療科技企業風格
-- ✅ 細緻的 hover 效果與 scroll reveal 動畫
-- ✅ 可直接部署到 GitHub Pages
+每一頁的頁首導覽、頁尾、結尾的聯絡區塊都是直接寫在 HTML 裡。要改導覽或頁尾，請把上表所有頁面（不含轉址頁與 `bubble-fusion`）都改到。`cases/` 底下的頁面路徑前面多一層 `../`，`404.html` 用的是 `/` 開頭的絕對路徑。
 
-### 頁面結構
+新增頁面時，複製一頁結構相近的頁面來改，並把網址加進 `sitemap.xml`。
 
-| 頁面 | 檔案 | 說明 |
-|------|------|------|
-| 首頁 | `index.html` | 企業價值主張、客戶背書、產品亮點 |
-| 解決方案 | `solutions.html` | B2B 敘事：痛點→方法→交付→效益 |
-| 產品 | `products.html` | 三大產品線詳細介紹 |
-| 案例 | `case-studies.html` | 成功案例展示與篩選 |
-| 關於我們 | `about.html` | 公司介紹、使命價值觀、合作流程 |
-| 聯絡我們 | `contact.html` | 聯絡資訊與表單選項 |
-| 資源 | `resources.html` | FAQ、文件下載、文章 |
+## 設計
 
----
+- 樣式全部在 `assets/css/style.css`，色彩與字體定義在檔案開頭的 `:root`。
+- 色彩依 VI 色票：深藍 `#002C70`、天藍 `#31B9E4`、墨黑 `#231815`、灰 `#CDCECE`、薄荷 `#84CCCC`。天藍不用於文字。
+- 字體：標題思源宋體（Noto Serif TC）、內文思源黑體（Noto Sans TC）、標籤與數字 IBM Plex Mono，由 Google Fonts 載入。
+- 版面以「左側標籤、右側內容」為主，用細線分隔，不用卡片陰影與漸層。動畫只有滑鼠移入等互動回饋。
+- 動態效果：閱讀進度條、頁首捲動後縮小、標題與圖片進場、分隔線由左畫出、首頁數字與業務分頁輪播、病理站別互動、客製開發時間軸、圖片放大、複製信箱。介面圖內的脈動與數值跳動寫在 SVG 檔裡。使用者開啟「減少動態效果」時全部停用；沒有 JS 時內容照樣完整顯示。
+- `assets/js/main.js` 負責上述互動，以及手機選單、頁尾年份與聯絡表單送出。
+- 分頁類元件（首頁業務、病理站別、生理監視畫面）用 `data-tabs` 標記，ARIA 屬性與鍵盤左右鍵切換都已處理；新增時照現有 HTML 結構複製即可。
 
-## 🚀 部署到 GitHub Pages
+圖片規則見 `assets/img/README.md`。
 
-### 方式一：直接部署
+## 文案規則
 
-1. **建立 GitHub Repository**
-   - 在 GitHub 建立新的 repository（例如：`zltc-website`）
+1. 每一句話都要是真的，而且能被客戶追問。沒有的東西不寫：沒有數字就不寫百分比，沒有的功能不寫「即將推出」。
+2. 用具體的名詞取代形容詞，例如寫「HL7 v2、FHIR」，不寫「完善的整合能力」。
+3. 不用這些詞：全方位、量身打造、無後顧之憂、賦能、一站式、數位轉型夥伴、「不只是……更是……」、確保、提升、專業、卓越、解決方案。
+4. 語氣平實，第一人稱「我們」，稱呼讀者「您」。
+5. 揭露範圍：
+   - 合作醫院可以列名稱，不放 Logo；案例一律不公開院所名稱，也不寫地區、年份與成效數字。
+   - 不寫導入時程與價格。
+   - 生理監視數據平台的定位是「資料彙整與管理」，避免「警示」「臨床決策」這類說法。
 
-2. **上傳檔案**
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit"
-   git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/zltc-website.git
-   git push -u origin main
-   ```
+## 本機預覽
 
-3. **啟用 GitHub Pages**
-   - 進入 Repository → Settings → Pages
-   - Source 選擇 `Deploy from a branch`
-   - Branch 選擇 `main` / `/ (root)`
-   - 點擊 Save
-
-4. **等待部署**
-   - 約 1-2 分鐘後，網站將在 `https://YOUR_USERNAME.github.io/zltc-website/` 上線
-
-### 方式二：使用自訂網域
-
-1. **設定 CNAME 檔案**
-   - 編輯 `CNAME` 檔案，將 `zltc-cloud.net` 替換為您的網域
-
-2. **DNS 設定**
-   - 在您的網域 DNS 服務商處新增以下記錄：
-   
-   **A Records (擇一):**
-   ```
-   185.199.108.153
-   185.199.109.153
-   185.199.110.153
-   185.199.111.153
-   ```
-   
-   **或 CNAME Record:**
-   ```
-   www -> YOUR_USERNAME.github.io
-   ```
-
-3. **在 GitHub 啟用自訂網域**
-   - Repository → Settings → Pages → Custom domain
-   - 輸入您的網域並儲存
-   - 勾選 "Enforce HTTPS"（建議）
-
----
-
-## 📁 檔案結構
-
-```
-OfficialWebsite/
-├── index.html              # 首頁
-├── solutions.html          # 解決方案頁
-├── products.html           # 產品頁
-├── case-studies.html       # 案例頁
-├── about.html              # 關於我們頁
-├── contact.html            # 聯絡我們頁
-├── resources.html          # 資源頁
-├── sitemap.xml             # SEO Sitemap
-├── robots.txt              # 爬蟲規則
-├── CNAME                   # 自訂網域設定
-├── README.md               # 本說明文件
-└── assets/
-    ├── css/
-    │   └── style.css       # 自訂樣式
-    ├── js/
-    │   └── main.js         # JavaScript 模組
-    └── img/
-        ├── clients/        # 客戶 Logo (placeholder)
-        └── mockups/        # 產品截圖 (placeholder)
+```bash
+python -m http.server 8765
 ```
 
----
+然後打開 http://localhost:8765 。在 Claude 桌面版可以直接用 `.claude/launch.json` 裡的 `site` 設定開預覽。
 
-## 🔧 需要替換的 Placeholder
+## 部署
 
-在正式上線前，請替換以下項目：
-
-### 1. 網域相關
-
-| 檔案 | 位置 | 說明 |
-|------|------|------|
-| `CNAME` | 整份檔案 | 替換為您的自訂網域 |
-| `sitemap.xml` | 所有 `<loc>` | 將 `zltc-cloud.net` 替換為實際網域 |
-| `robots.txt` | Sitemap URL | 將 `zltc-cloud.net` 替換為實際網域 |
-| 所有 `.html` | `<link rel="canonical">` | 替換為實際網址 |
-| 所有 `.html` | `og:url`, `twitter:url` | 替換為實際網址 |
-
-### 2. 圖片資源
-
-| 路徑 | 說明 |
-|------|------|
-| `assets/img/favicon-32x32.png` | 32x32 favicon |
-| `assets/img/favicon-16x16.png` | 16x16 favicon |
-| `assets/img/apple-touch-icon.png` | 180x180 Apple Touch Icon |
-| `assets/img/og-image.png` | Open Graph 圖片 (建議 1200x630) |
-| `assets/img/clients/` | 客戶 Logo (如有) |
-| `assets/img/mockups/` | 產品截圖 (如有) |
-
-### 3. 表單設定 (contact.html)
-
-如需使用線上表單，請選擇以下方式之一：
-
-**Google 表單：**
-1. 建立 Google 表單
-2. 取得嵌入網址
-3. 在 `contact.html` 中將 placeholder 區塊替換為 iframe
-
-**Formspree：**
-1. 在 [formspree.io](https://formspree.io) 註冊
-2. 建立表單，取得 form ID
-3. 將 `contact.html` 中的 `YOUR_FORM_ID` 替換為實際 ID
-4. 移除 submit 按鈕的 `disabled` 屬性
-
----
-
-## 🎨 設計系統
-
-### 顏色變數
-
-```css
---zltc-primary: #0d4a6f;       /* 主色 - 深藍 */
---zltc-primary-dark: #083550;   /* 主色深 */
---zltc-primary-light: #1a6fa8;  /* 主色淺 */
---zltc-secondary: #2d8a9e;      /* 次要色 - 青綠 */
---zltc-accent: #3ba3b8;         /* 強調色 */
-```
-
-### 字型
-
-預設使用 Google Fonts 的 **Noto Sans TC**，自動 fallback 到系統字型。
-
-### 響應式斷點
-
-使用 Bootstrap 5 預設斷點：
-- `sm`: 576px
-- `md`: 768px
-- `lg`: 992px
-- `xl`: 1200px
-- `xxl`: 1400px
-
----
-
-## 🛠 技術細節
-
-### 相依套件 (CDN)
-
-- Bootstrap 5.3.2
-- Bootstrap Icons 1.11.1
-- Google Fonts (Noto Sans TC)
-
-### JavaScript 功能
-
-- **共用元件載入**：Navbar 與 Footer 透過 JavaScript 注入
-- **Scroll Reveal**：使用 IntersectionObserver 實現滾動動畫
-- **Navbar 滾動效果**：滾動時變更背景與陰影
-- **案例篩選**：支援按類別篩選案例卡片
-- **Modal 動態內容**：案例詳情透過 data attributes 動態載入
-
-### SEO 配置
-
-每頁皆包含：
-- 獨立的 `<title>` 與 `meta description`
-- Open Graph tags (og:title, og:description, og:image, og:url)
-- Twitter Card tags
-- Canonical URL
-- 結構化的 HTML5 語意標籤
-
----
-
-## 📝 維護注意事項
-
-1. **新增頁面時**
-   - 複製現有頁面結構
-   - 更新 `data-page` 屬性
-   - 在 `main.js` 的 NavbarComponent 中新增導覽連結
-   - 更新 `sitemap.xml`
-
-2. **修改共用元件**
-   - Navbar 與 Footer 定義在 `assets/js/main.js`
-   - 修改後會自動套用到所有頁面
-
-3. **樣式修改**
-   - 自訂樣式在 `assets/css/style.css`
-   - CSS 變數定義在 `:root` 選擇器中
-
----
-
-## 📞 聯絡資訊
-
-**湛盧科技有限公司**  
-Zhan-Lu Technology Co., Ltd. (ZLTC)
-
-- Email: [contact@zltc-cloud.net](mailto:contact@zltc-cloud.net)
-
----
-
-## 📄 授權
-
-© 2026 湛盧科技有限公司 版權所有。
+推送到 `main` 後，GitHub Pages 會自動更新。自訂網域設定在 `CNAME`。
