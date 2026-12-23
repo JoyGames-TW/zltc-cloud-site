@@ -30,7 +30,7 @@ text{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sa
 <path transform="translate(82 58) scale(1.2)" d="M1.6 0h8.8a1.6 1.6 0 0 1 1.4 2.4L7.4 9.2a1.6 1.6 0 0 1-2.8 0L.2 2.4A1.6 1.6 0 0 1 1.6 0z" fill="#31B9E4"/>
 <text x="106" y="70" font-size="16" class="b" style="fill:#fff">預約客服</text>
 <rect x="282" y="116" width="254" height="48" fill="#DDF2FA" rx="10"/>
-<text x="409" y="146" font-size="17" text-anchor="middle">這週五下午可以約洗牙嗎？</text>
+<text x="409" y="146" font-size="17" text-anchor="middle">這週五下午可以約諮詢嗎？</text>
 <rect x="84" y="186" width="286" height="48" fill="#F1F2EF" rx="10"/>
 <text x="104" y="216" font-size="17">週五下午可預約的時段如下：</text>
 <rect x="84" y="248" width="92" height="40" fill="#002C70" stroke="#002C70" rx="20"/>
@@ -43,7 +43,7 @@ text{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sa
 <text x="490" y="342" font-size="17" class="m" text-anchor="middle">14:00</text>
 <rect x="84" y="384" width="316" height="72" fill="#F1F2EF" rx="10"/>
 <text x="104" y="414" font-size="17" class="md">預約完成。</text>
-<text x="104" y="440" font-size="16" class="mu">週五 14:00　洗牙</text>
+<text x="104" y="440" font-size="16" class="mu">週五 14:00　諮詢</text>
 <path d="M574 270H630" fill="none" stroke="#002C70" stroke-width="1.5" class="flow" marker-end="url(#ah)"/>
 <rect x="646" y="40" width="494" height="460" fill="#fff" stroke="#CDCECE" rx="6"/>
 <path d="M646 88V46a6 6 0 0 1 6-6h482a6 6 0 0 1 6 6v42z" fill="#F1F2EF"/>
@@ -62,7 +62,7 @@ text{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sa
 <text x="760" y="156" font-size="16" class="mu">已預約</text>
 <rect x="740" y="194" width="372" height="64" fill="#DDF2FA" stroke="#002C70" rx="3"/>
 <rect x="740" y="194" width="5" height="64" fill="#002C70"/>
-<text x="764" y="232" font-size="17" class="b nv">洗牙</text>
+<text x="764" y="232" font-size="17" class="b nv">諮詢</text>
 <circle cx="1062" cy="226" r="5" fill="#31B9E4"/>
 <circle cx="1062" cy="226" r="5" fill="none" stroke="#31B9E4" stroke-width="1.5" class="pulse"/>
 <text x="1092" y="231" font-size="14" class="nv" text-anchor="middle">新</text>

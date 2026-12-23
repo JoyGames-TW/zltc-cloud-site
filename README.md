@@ -9,7 +9,7 @@
 | `index.html` | 首頁 |
 | `pathology.html` | 病理系統 |
 | `monitoring.html` | 病房生理監視數據平台 |
-| `dental-booking.html` | AI 預約客服系統 |
+| `ai-booking.html` | AI 預約客服系統 |
 | `development.html` | 客製開發（院內系統、報表、App、接手舊系統） |
 | `cases/*.html` | 六個案例，各一頁，由各產品頁的「相關案例」連入 |
 | `about.html` | 關於、合作方式、公司資料 |
