@@ -63,5 +63,5 @@ text{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sa
 <line x1="1030.0" y1="356.0" x2="1114.0" y2="356.0" stroke="#CDCECE" stroke-width="1"/>
 <line x1="1030.0" y1="368.0" x2="1114.0" y2="368.0" stroke="#CDCECE" stroke-width="1"/>
 <path d="M572 230 H640 V348 H696" fill="none" stroke="#002C70" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)" class="flow"/>
-<text x="60.0" y="444.0" font-size="13" class="mu">不同角色看到的層級不同，可以從總覽往下查到明細</text>
+<text x="60.0" y="444.0" font-size="13" class="mu">依角色顯示不同層級，可從總覽查到明細</text>
 </svg>

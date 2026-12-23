@@ -322,7 +322,7 @@
       .then(function (res) {
         if (!res.ok) throw new Error(res.status);
         form.reset();
-        status.textContent = '已收到您的訊息。我們會在服務時間內回信到您留下的信箱。';
+        status.textContent = '訊息已送出，服務時間內會回信到填寫的信箱。';
         status.hidden = false;
         button.disabled = false;
         button.textContent = '送出';

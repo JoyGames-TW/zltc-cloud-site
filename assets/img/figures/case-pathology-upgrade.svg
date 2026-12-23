@@ -70,6 +70,6 @@ text{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sa
 <line x1="394.0" y1="160.0" x2="438.0" y2="160.0" stroke="#002C70" stroke-width="1.5" marker-end="url(#ah)"/>
 <line x1="764.0" y1="160.0" x2="808.0" y2="160.0" stroke="#002C70" stroke-width="1.5" marker-end="url(#ah)"/>
 <rect x="80.0" y="316.0" width="1040.0" height="54.0" fill="#F7F8F6" stroke="#CDCECE" stroke-width="1" rx="3"/>
-<text x="600.0" y="349.0" font-size="15" class="md" text-anchor="middle">使用者熟悉的操作方式保留，學習時間縮短</text>
+<text x="600.0" y="349.0" font-size="15" class="md" text-anchor="middle">保留使用者熟悉的操作方式，縮短學習時間</text>
 <text x="80.0" y="420.0" font-size="13" class="mu">每一格代表系統的一個功能區塊</text>
 </svg>

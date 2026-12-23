@@ -650,7 +650,7 @@ main { counter-reset: sec; }
 
 .facts__list {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   margin: 0;
 }
 
@@ -1483,9 +1483,6 @@ html:not(.js) .explorer__panel { margin-bottom: 28px; }
 .faq__answer { max-width: 40em; padding: 0 0 26px; color: var(--ink-2); }
 
 /* ---------- Case list ---------- */
-.case-group + .case-group { margin-top: 72px; }
-.case-group > .label { margin-bottom: 16px; }
-
 .case-list { margin: 0; padding: 0; list-style: none; }
 
 .case-row {
@@ -2011,8 +2008,7 @@ html:not(.js) .explorer__panel { margin-bottom: 28px; }
   .hero__figure::after { top: -16px; left: -6px; width: 36px; height: 30px; }
   .hero-card { position: relative; left: auto; bottom: auto; width: auto; max-width: 340px; margin: 72px 0 0; }
 
-  .facts__list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 0; }
-  .facts__list > div:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .facts__list > div { padding: 4px 16px 4px 24px; }
 
   .split,
   .case-body,
@@ -2056,6 +2052,16 @@ html:not(.js) .explorer__text { display: block; color: var(--ink-2); }
   body { font-size: 1rem; }
   .lede { font-size: 1.0625rem; }
 
+  .facts__list { grid-template-columns: minmax(0, 1fr); }
+  .facts__list > div {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 14px 0;
+    border-left: 0;
+  }
+  .facts__list > div + div { border-top: 1px solid rgba(255, 255, 255, 0.2); }
+
   .case-row { grid-template-columns: minmax(0, 1fr) 20px; }
   .case-row p { grid-column: 1; }
   .case-row__go { grid-row: 1; grid-column: 2; }
@@ -2093,7 +2099,7 @@ html:not(.js) .explorer__text { display: block; color: var(--ink-2); }
   /* 圖表在手機上保留可讀尺寸，改為左右滑動 */
   .fig__frame { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .fig__frame img { width: 760px; max-width: none; }
-  .fig figcaption::after { content: "可左右滑動，或點「放大」"; color: var(--muted); }
+  .fig figcaption::after { content: "可左右滑動或點「放大」"; color: var(--muted); }
   .lightbox__inner img { width: 960px; max-width: none; }
 }
 

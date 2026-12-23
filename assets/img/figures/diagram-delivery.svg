@@ -42,13 +42,13 @@ text{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sa
 <text x="590.0" y="90.0" font-size="19" class="b" text-anchor="middle">開發</text>
 <rect x="422" y="102" width="16" height="16" fill="#002C70" transform="rotate(45 430 110)"/>
 <text x="430.0" y="148.0" font-size="15" class="md" text-anchor="middle">可操作版本 1</text>
-<text x="430.0" y="171.0" font-size="14" class="mu" text-anchor="middle">您試用、回饋</text>
+<text x="430.0" y="171.0" font-size="14" class="mu" text-anchor="middle">使用單位試用、回饋</text>
 <rect x="582" y="102" width="16" height="16" fill="#002C70" transform="rotate(45 590 110)"/>
 <text x="590.0" y="148.0" font-size="15" class="md" text-anchor="middle">可操作版本 2</text>
-<text x="590.0" y="171.0" font-size="14" class="mu" text-anchor="middle">您試用、回饋</text>
+<text x="590.0" y="171.0" font-size="14" class="mu" text-anchor="middle">使用單位試用、回饋</text>
 <rect x="742" y="102" width="16" height="16" fill="#002C70" transform="rotate(45 750 110)"/>
 <text x="750.0" y="148.0" font-size="15" class="md" text-anchor="middle">可操作版本 3</text>
-<text x="750.0" y="171.0" font-size="14" class="mu" text-anchor="middle">您試用、回饋</text>
+<text x="750.0" y="171.0" font-size="14" class="mu" text-anchor="middle">使用單位試用、回饋</text>
 <text x="920.0" y="64.0" font-size="14" class="m nv" text-anchor="middle">04</text>
 <text x="920.0" y="90.0" font-size="19" class="b" text-anchor="middle">上線</text>
 <circle cx="920.0" cy="110.0" r="8" fill="#002C70" stroke="#002C70" stroke-width="2"/>
@@ -61,5 +61,5 @@ text{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sa
 <text x="1060.0" y="171.0" font-size="15" class="mu" text-anchor="middle">緊急聯絡管道</text>
 <rect x="60.0" y="238.0" width="1070.0" height="64.0" fill="#F7F8F6" rx="3"/>
 <path transform="translate(84 262) scale(1.6)" d="M1.6 0h8.8a1.6 1.6 0 0 1 1.4 2.4L7.4 9.2a1.6 1.6 0 0 1-2.8 0L.2 2.4A1.6 1.6 0 0 1 1.6 0z" fill="#31B9E4"/>
-<text x="116.0" y="278.0" font-size="18" class="md">原始碼在交付時一律移交給您</text>
+<text x="116.0" y="278.0" font-size="18" class="md">原始碼隨系統一併移交</text>
 </svg>

@@ -27,7 +27,7 @@ text{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sa
 <rect x="0.0" y="0.0" width="1200.0" height="460.0" fill="#fff"/>
 <rect x="40.0" y="160.0" width="200.0" height="120.0" fill="#DDF2FA" stroke="#002C70" stroke-width="1.5" rx="3"/>
 <text x="140.0" y="215.3" font-size="17" class="md" text-anchor="middle" style="fill:#231815">一套程式碼</text>
-<text x="140.0" y="237.9" font-size="13" text-anchor="middle" style="fill:#69635E">Flutter／Unity</text>
+<text x="140.0" y="237.9" font-size="13" text-anchor="middle" style="fill:#69635E">跨平台開發</text>
 <text x="320.0" y="76.0" font-size="13" class="m md nv">iOS</text>
 <rect x="320.0" y="90.0" width="170.0" height="60.0" fill="#fff" stroke="#002C70" stroke-width="1.5" rx="3"/>
 <text x="405.0" y="124.4" font-size="15" class="md" text-anchor="middle" style="fill:#231815">iOS 建置</text>
@@ -55,6 +55,6 @@ text{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sa
 <text x="1035.0" y="324.4" font-size="15" class="md" text-anchor="middle" style="fill:#fff">上架</text>
 <path d="M242 220 H280 V320 H316" fill="none" stroke="#002C70" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
 <path d="M1035 352 V410 H140 V284" fill="none" stroke="#69635E" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ahg)" class="flow"/>
-<text x="590.0" y="432.0" font-size="13" class="mu" text-anchor="middle">後續版本更新：同樣流程再走一次</text>
+<text x="590.0" y="432.0" font-size="13" class="mu" text-anchor="middle">後續版本依同樣流程更新</text>
 <text x="1160.0" y="40.0" font-size="13" class="mu" text-anchor="end">可代辦 App Store 與 Google Play 上架</text>
 </svg>

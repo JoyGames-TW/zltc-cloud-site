@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>醫學中心病理資訊系統導入｜案例｜湛盧科技</title>
-  <meta name="description" content="在病理科照常作業的情況下，新系統分階段上線，並接上院內既有的 HIS 與 LIS。">
+  <meta name="description" content="醫學中心導入病理資訊系統的案例。系統分階段上線，導入期間病理科照常作業，並以 HL7 介接院內既有的 HIS 與 LIS。">
   <link rel="canonical" href="https://zltc-cloud.net/cases/pathology-medical-center.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="湛盧科技">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:url" content="https://zltc-cloud.net/cases/pathology-medical-center.html">
   <meta property="og:title" content="醫學中心病理資訊系統導入｜案例｜湛盧科技">
-  <meta property="og:description" content="在病理科照常作業的情況下，新系統分階段上線，並接上院內既有的 HIS 與 LIS。">
+  <meta property="og:description" content="醫學中心導入病理資訊系統的案例。系統分階段上線，導入期間病理科照常作業，並以 HL7 介接院內既有的 HIS 與 LIS。">
   <meta property="og:image" content="https://zltc-cloud.net/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -40,9 +40,9 @@
       <nav class="nav" id="site-nav" aria-label="主要導覽">
         <ul>
         <li><a href="../pathology.html">病理系統</a></li>
-        <li><a href="../monitoring.html">生理監視數據平台</a></li>
+        <li><a href="../monitoring.html">病房生理監視數據平台</a></li>
+        <li><a href="../dental-booking.html">AI 預約客服系統</a></li>
         <li><a href="../development.html">客製開發</a></li>
-        <li><a href="../cases/index.html" aria-current="page">案例</a></li>
         <li><a href="../about.html">關於</a></li>
         </ul>
         <a class="btn" href="../contact.html">聯絡我們</a>
@@ -56,17 +56,17 @@
       <img class="page-head__deco" src="../assets/img/brand/mark-light.svg" alt="" aria-hidden="true" width="360" height="360">
       <div class="wrap page-head__grid">
         <div>
-          <p class="breadcrumb"><a href="index.html">案例</a>　／　病理系統</p>
+          <p class="breadcrumb"><a href="../pathology.html">病理系統</a>　／　案例</p>
           <p class="label">病理系統</p>
           <h1 id="page-title">醫學中心病理資訊系統導入</h1>
-          <p class="lede">在病理科照常作業的情況下，新系統分階段上線，並接上院內既有的 HIS 與 LIS。</p>
+          <p class="lede">系統分階段上線，導入期間病理科照常作業，並以 HL7 介接院內既有的 HIS 與 LIS。</p>
         </div>
           <aside class="page-head__card" aria-label="案例摘要">
             <p class="page-head__card-title">案例摘要</p>
             <dl>
-              <dt>客戶</dt><dd>醫學中心（不公開名稱）</dd>
+              <dt>客戶</dt><dd>醫學中心，不公開名稱</dd>
               <dt>類別</dt><dd>病理系統</dd>
-              <dt>技術</dt><dd>病理資訊系統、HL7 介接、資料庫設計</dd>
+              <dt>技術</dt><dd>HL7 介接、資料庫設計</dd>
             </dl>
           </aside>
       </div>
@@ -75,28 +75,28 @@
       <div class="wrap">
         <div class="case-body">
           <h2>原本的情況</h2>
-          <div class="prose"><p>這家醫學中心的病理作業，原本靠紙本和幾套分散的系統。檢體走到哪一站不容易追蹤，報告產製花時間，跨部門協作也多半靠人工聯繫。</p></div>
+          <div class="prose"><p>病理作業原本以紙本搭配幾套分散的系統進行。要知道檢體走到哪一站並不容易，報告產製費時，跨部門協作也多半靠人工聯繫。</p></div>
         </div>
         <div class="case-body">
           <h2>難處</h2>
-          <div class="prose"><p>病理科不能停下來等新系統。新系統要在日常作業照常進行時逐步導入，同時整合院內既有的 HIS 與 LIS，舊資料也要完整移轉。</p></div>
+          <div class="prose"><p>日常作業不能中斷，新系統只能逐步導入。除了整合 HIS 與 LIS，舊資料也必須完整移轉。</p></div>
         </div>
         <div class="case-body">
           <h2>做法</h2>
-          <div class="prose"><p>分階段導入：先完成檢體管理，再逐步擴充報告產製與歸檔。院內系統透過 HL7 標準介接，並為科內人員安排教育訓練。</p></div>
+          <div class="prose"><p>先上線檢體管理，再逐步擴充報告產製與歸檔。HIS 與 LIS 以 HL7 標準介接，並為科內人員安排教育訓練。</p></div>
         </div>
         <div class="case-body">
           <div></div>
           <div>
             <figure class="fig fig--wide">
-              <div class="fig__frame"><img src="../assets/img/figures/case-pathology-rollout.svg" alt="分階段導入示意：第一階段上線檢體管理，第二階段加入報告產製，第三階段加入歸檔；病理科日常作業全程持續，院內 HIS 與 LIS 以 HL7 介接。" width="1200" height="470" decoding="async"></div>
+              <div class="fig__frame"><img src="../assets/img/figures/case-pathology-rollout.svg" alt="分階段導入示意圖。第一階段上線檢體管理，第二階段加入報告產製，第三階段加入歸檔。導入期間病理科日常作業照常進行，HIS 與 LIS 以 HL7 介接。" width="1200" height="470" decoding="async"></div>
               <figcaption><b>圖 1</b><span>分階段導入示意</span></figcaption>
             </figure>
           </div>
         </div>
         <div class="case-body">
           <h2>結果</h2>
-          <div class="prose"><p>上線後，報告產製的時間縮短，檢體追蹤更完整，跨部門協作也比以前順暢。</p></div>
+          <div class="prose"><p>報告產製的時間縮短，檢體追蹤與跨部門協作也都有所改善。</p></div>
         </div>
         <div class="case-body">
           <h2>用到的技術</h2>
@@ -119,7 +119,7 @@
             <a href="instrument-data-platform.html"><span>儀器數據</span><strong>醫療儀器數據監控平台</strong></a>
             <a href="mobile-app.html"><span>客製開發</span><strong>跨平台行動 App 開發</strong></a>
           </nav>
-          <p style="margin-top:28px"><a class="arrow-link" href="index.html">全部案例</a></p>
+          <p style="margin-top:28px"><a class="arrow-link" href="../pathology.html">查看病理系統</a></p>
         </div>
       </div>
     </section>
@@ -127,7 +127,7 @@
       <div class="wrap split">
         <div class="split__rail"><p class="label">聯絡</p></div>
         <div>
-          <h2 id="closing-title">想先聊聊需求，直接寫信就可以</h2>
+          <h2 id="closing-title">專案洽詢</h2>
           <div class="closing__mail-row">
             <a class="closing__mail" href="mailto:contact@zltc-cloud.net">contact@zltc-cloud.net</a>
             <button class="copy-btn" type="button" data-copy="contact@zltc-cloud.net" hidden>複製信箱</button>
@@ -147,15 +147,15 @@
       <div class="site-footer__grid">
         <div class="site-footer__brand">
           <img src="../assets/img/company-logos/logo-white-horizontal.png" alt="湛盧科技有限公司" width="200" height="57" loading="lazy">
-          <p>病理系統、病房生理監視數據平台，以及醫療相關的客製系統與 App 開發。</p>
+          <p>病理系統、病房生理監視數據平台、AI 預約客服系統，以及醫療相關的客製開發。</p>
         </div>
         <div>
           <h2>頁面</h2>
           <ul>
             <li><a href="../pathology.html">病理系統</a></li>
-            <li><a href="../monitoring.html">生理監視數據平台</a></li>
+            <li><a href="../monitoring.html">病房生理監視數據平台</a></li>
+            <li><a href="../dental-booking.html">AI 預約客服系統</a></li>
             <li><a href="../development.html">客製開發</a></li>
-            <li><a href="../cases/index.html">案例</a></li>
             <li><a href="../about.html">關於</a></li>
             <li><a href="../contact.html">聯絡我們</a></li>
           </ul>

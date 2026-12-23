@@ -9,14 +9,14 @@
 | `index.html` | 首頁 |
 | `pathology.html` | 病理系統 |
 | `monitoring.html` | 病房生理監視數據平台 |
+| `dental-booking.html` | AI 預約客服系統 |
 | `development.html` | 客製開發（院內系統、報表、App、接手舊系統） |
-| `cases/index.html` | 案例總覽 |
-| `cases/*.html` | 六個案例，各一頁 |
-| `about.html` | 關於、做事的規則、公司資料 |
+| `cases/*.html` | 六個案例，各一頁，由各產品頁的「相關案例」連入 |
+| `about.html` | 關於、合作方式、公司資料 |
 | `contact.html` | 聯絡表單（Formspree `xnjjnbvk`） |
 | `privacy-policy.html`、`terms.html` | 隱私政策、服務條款 |
 | `404.html` | 找不到頁面（GitHub Pages 會自動使用） |
-| `solutions.html`、`products.html`、`resources.html`、`case-studies.html` | 舊網址的轉址頁，保留讓舊連結不失效 |
+| `solutions.html`、`products.html`、`resources.html`、`case-studies.html`、`cases/index.html` | 舊網址的轉址頁，保留讓舊連結不失效 |
 | `bubble-fusion/privacy/` | App 隱私權政策頁（應用程式商店上架用）。**不要移動或改名** |
 
 ## 修改共用區塊
@@ -42,7 +42,8 @@
 1. 每一句話都要是真的，而且能被客戶追問。沒有的東西不寫：沒有數字就不寫百分比，沒有的功能不寫「即將推出」。
 2. 用具體的名詞取代形容詞，例如寫「HL7 v2、FHIR」，不寫「完善的整合能力」。
 3. 不用這些詞：全方位、量身打造、無後顧之憂、賦能、一站式、數位轉型夥伴、「不只是……更是……」、確保、提升、專業、卓越、解決方案。
-4. 語氣平實，第一人稱「我們」，稱呼讀者「您」。
+4. 標題直接寫主題，不用「前半句，後半句」的句型。少用「我們」「您」，以系統、病理科、院方等明確主詞寫。
+   同一項服務只用一個名稱：病理系統、病房生理監視數據平台、AI 預約客服系統、客製開發。
 5. 揭露範圍：
    - 合作醫院可以列名稱，不放 Logo；案例一律不公開院所名稱，也不寫地區、年份與成效數字。
    - 不寫導入時程與價格。

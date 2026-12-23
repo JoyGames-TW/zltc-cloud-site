@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>湛盧科技｜病理系統、病房生理監視數據平台與醫療客製開發</title>
-  <meta name="description" content="湛盧科技是高雄的軟體公司，開發病理系統與病房生理監視數據平台，也承接醫療相關的客製系統與 App。系統部署在醫院院內主機，原始碼交付給客戶。">
+  <meta name="description" content="湛盧科技是高雄的軟體公司，開發病理系統、病房生理監視數據平台與牙科診所使用的 AI 預約客服系統，並承接醫療相關的院內系統、管理報表與 App 客製開發。">
   <link rel="canonical" href="https://zltc-cloud.net/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="湛盧科技">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:url" content="https://zltc-cloud.net/">
   <meta property="og:title" content="湛盧科技｜病理系統、病房生理監視數據平台與醫療客製開發">
-  <meta property="og:description" content="湛盧科技是高雄的軟體公司，開發病理系統與病房生理監視數據平台，也承接醫療相關的客製系統與 App。系統部署在醫院院內主機，原始碼交付給客戶。">
+  <meta property="og:description" content="湛盧科技是高雄的軟體公司，開發病理系統、病房生理監視數據平台與牙科診所使用的 AI 預約客服系統，並承接醫療相關的院內系統、管理報表與 App 客製開發。">
   <meta property="og:image" content="https://zltc-cloud.net/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -41,9 +41,9 @@
       <nav class="nav" id="site-nav" aria-label="主要導覽">
         <ul>
         <li><a href="pathology.html">病理系統</a></li>
-        <li><a href="monitoring.html">生理監視數據平台</a></li>
+        <li><a href="monitoring.html">病房生理監視數據平台</a></li>
+        <li><a href="dental-booking.html">AI 預約客服系統</a></li>
         <li><a href="development.html">客製開發</a></li>
-        <li><a href="cases/index.html">案例</a></li>
         <li><a href="about.html">關於</a></li>
         </ul>
         <a class="btn" href="contact.html">聯絡我們</a>
@@ -57,17 +57,17 @@
       <div class="wrap hero__grid">
         <div>
           <p class="label">湛盧科技｜高雄・左營</p>
-          <h1 id="hero-title"><span class="keep">替病理科與護理站</span><span class="keep">寫系統</span></h1>
-          <p class="lede">我們是高雄的軟體公司，團隊十人以內。主要開發病理系統和病房生理監視數據平台，也承接醫療相關的客製系統與 App。系統裝在醫院自己的主機上，原始碼交給客戶。</p>
+          <h1 id="hero-title"><span class="keep">醫療資訊系統</span><span class="keep">與客製開發</span></h1>
+          <p class="lede">湛盧科技開發病理系統、病房生理監視數據平台與 AI 預約客服系統，也承接醫療相關的院內系統、管理報表與 App。公司位於高雄，全台皆可<span class="keep">派人到院。</span></p>
           <div class="btn-row">
-            <a class="btn btn--arrow" href="contact.html">聯絡我們</a>
-            <a class="arrow-link" href="cases/index.html">看做過的案子</a>
+            <a class="btn btn--arrow" href="contact.html">填寫聯絡表單</a>
+            <a class="arrow-link" href="cases/pathology-medical-center.html">查看醫學中心案例</a>
           </div>
         </div>
         <div class="hero__visual">
           <figure class="hero__figure">
-            <img src="assets/img/figures/ui-pathology-worklist.svg" alt="病理系統工作清單畫面示意：依病理號列出組織病理、細胞病理、免疫染色與分子病理的檢體，以及每一件目前所在的站別與狀態。" width="1200" height="760" fetchpriority="high">
-            <figcaption>圖 1　病理系統工作清單（介面示意，資料為虛構）</figcaption>
+            <img src="assets/img/figures/ui-pathology-worklist.svg" alt="病理系統的工作清單示意圖，逐列顯示病理號、病理類別、送檢科別、檢體目前的站別與狀態。" width="1200" height="760" fetchpriority="high">
+            <figcaption>圖 1　病理系統工作清單示意，資料為虛構</figcaption>
           </figure>
           <aside class="hero-card" aria-label="單一檢體的站別紀錄示意">
             <p class="hero-card__head"><b>S26-10398</b><span>組織病理・胸腔外科</span></p>
@@ -80,18 +80,17 @@
               <li class="is-now"><span>判讀</span><time>進行中</time></li>
               <li><span>發報告</span><time>—</time></li>
             </ol>
-            <p class="hero-card__foot">站別紀錄・介面示意，資料為虛構</p>
+            <p class="hero-card__foot">站別紀錄示意，資料為虛構</p>
           </aside>
         </div>
       </div>
     </section>
-    <section class="facts" aria-label="幾個數字">
+    <section class="facts" aria-label="公司概況">
       <div class="wrap">
         <dl class="facts__list">
           <div><dt>合作過的醫院</dt><dd><span data-count="5">5</span><small>家</small></dd></div>
-          <div><dt>網站上的案例</dt><dd><span data-count="6">6</span><small>個</small></dd></div>
           <div><dt>涵蓋的病理作業</dt><dd><span data-count="3">3</span><small>類</small></dd></div>
-          <div><dt>團隊人數</dt><dd><span data-count="10">10</span><small>人以內</small></dd></div>
+          <div><dt>自有產品</dt><dd>多項</dd></div>
         </dl>
       </div>
     </section>
@@ -115,11 +114,11 @@
         <div class="section-head">
           <div class="split__rail"><p class="label">業務</p></div>
           <div>
-            <h2 class="section-title" id="services-title">我們做的三件事</h2>
+            <h2 class="section-title" id="services-title">產品與服務</h2>
           </div>
         </div>
         <div class="svc ruled" data-tabs data-autoplay="8000">
-          <div class="svc__list" role="tablist" aria-label="三項業務">
+          <div class="svc__list" role="tablist" aria-label="產品與服務">
             <button class="svc__tab" type="button" role="tab" id="svc-tab-1" aria-controls="svc-panel-1" aria-selected="true">
               <span class="svc__num">01</span><span class="svc__name">病理系統</span><span class="svc__hint">組織、細胞、免疫染色與分子病理</span>
               <span class="svc__bar" aria-hidden="true"></span>
@@ -129,7 +128,11 @@
               <span class="svc__bar" aria-hidden="true"></span>
             </button>
             <button class="svc__tab" type="button" role="tab" id="svc-tab-3" aria-controls="svc-panel-3" aria-selected="false">
-              <span class="svc__num">03</span><span class="svc__name">客製開發</span><span class="svc__hint">院內系統、管理報表與 App</span>
+              <span class="svc__num">03</span><span class="svc__name">AI 預約客服系統</span><span class="svc__hint">牙科診所使用</span>
+              <span class="svc__bar" aria-hidden="true"></span>
+            </button>
+            <button class="svc__tab" type="button" role="tab" id="svc-tab-4" aria-controls="svc-panel-4" aria-selected="false">
+              <span class="svc__num">04</span><span class="svc__name">客製開發</span><span class="svc__hint">院內系統、管理報表與 App</span>
               <span class="svc__bar" aria-hidden="true"></span>
             </button>
           </div>
@@ -137,32 +140,41 @@
             <div class="svc__panel" role="tabpanel" id="svc-panel-1" aria-labelledby="svc-tab-1">
               <h3 class="svc__panel-title">病理系統</h3>
               <figure class="fig">
-                <div class="fig__frame"><img src="assets/img/figures/diagram-pathology-flow.svg" alt="三類病理作業流程示意：組織病理、細胞病理、免疫染色與分子病理各有站別，醫囑由 HIS／LIS 進入，報告回到 HIS／LIS。" width="1200" height="600" decoding="async"></div>
+                <div class="fig__frame"><img src="assets/img/figures/diagram-pathology-flow.svg" alt="三類病理作業的流程圖。組織病理、細胞病理、免疫染色與分子病理各有站別，醫囑由 HIS／LIS 帶入，報告送回 HIS／LIS。" width="1200" height="600" decoding="async"></div>
                 <figcaption><b>圖 2</b><span>三類病理作業的流程示意</span></figcaption>
               </figure>
-              <p>給病理科用的系統，涵蓋組織病理、細胞病理、免疫染色與分子病理。透過 HL7 v2 或 FHIR，和院內的 HIS、LIS 交換醫囑與報告。</p>
+              <p>病理科從收件到發報告使用的系統，三類病理作業各有對應的流程。醫囑由 HIS 或 LIS 帶入，報告完成後送回。</p>
               <ul class="svc__facts"><li>部署｜院內主機</li><li>介接｜HL7 v2・FHIR・資料庫直連</li></ul>
-              <a class="arrow-link" href="pathology.html">看病理系統</a>
+              <a class="arrow-link" href="pathology.html">查看病理作業與介接方式</a>
             </div>
             <div class="svc__panel" role="tabpanel" id="svc-panel-2" aria-labelledby="svc-tab-2">
               <h3 class="svc__panel-title">病房生理監視數據平台</h3>
               <figure class="fig">
-                <div class="fig__frame"><img src="assets/img/figures/ui-monitoring-ward.svg" alt="護理站床位總覽畫面示意：每床顯示心率、血氧、血壓、呼吸、體溫的最新數值與量測時間，並標示連線中、設備離線或空床。" width="1200" height="760" decoding="async"></div>
-                <figcaption><b>圖 3</b><span>護理站的床位總覽（介面示意，資料為虛構）</span></figcaption>
+                <div class="fig__frame"><img src="assets/img/figures/ui-monitoring-ward.svg" alt="護理站床位總覽示意圖，每床顯示心率、血氧、血壓、呼吸、體溫與量測時間，並標示連線中、設備離線或空床。" width="1200" height="760" decoding="async"></div>
+                <figcaption><b>圖 3</b><span>護理站床位總覽示意，資料為虛構</span></figcaption>
               </figure>
-              <p>把病房床邊監視器的量測資料收進同一個系統。護理站在一個畫面看整個病房各床的最新數值，護理長看量測紀錄與設備連線情形的統計。</p>
+              <p>床邊監視器的量測資料集中到同一個系統。護理站查看整個病房的最新數值，護理長查閱量測紀錄與設備連線統計。</p>
               <ul class="svc__facts"><li>使用者｜護理站・護理長</li><li>用途｜資料彙整與管理</li></ul>
-              <a class="arrow-link" href="monitoring.html">看生理監視數據平台</a>
+              <a class="arrow-link" href="monitoring.html">查看床位總覽與管理報表</a>
             </div>
             <div class="svc__panel" role="tabpanel" id="svc-panel-3" aria-labelledby="svc-tab-3">
+              <h3 class="svc__panel-title">AI 預約客服系統</h3>
+              <figure class="fig">
+                <div class="fig__frame"><img src="assets/img/figures/ui-dental-booking.svg" alt="預約客服示意圖。左側為病患在對話中詢問週五下午能否洗牙並選擇 14:00，右側為預約完成後出現在當天行程中的洗牙預約。" width="1200" height="560" decoding="async"></div>
+                <figcaption><b>圖 4</b><span>病患對話與預約結果示意，資料為虛構</span></figcaption>
+              </figure>
+              <p>病患以私訊詢問費用、時段或診所資訊時由 AI 回覆，並可在對話中完成預約。需要人工處理的對話轉由櫃台接手。</p>
+              <ul class="svc__facts"><li>適用｜牙科診所</li><li>用途｜諮詢回覆與預約</li></ul>
+              <a class="arrow-link" href="dental-booking.html">查看使用情境與回覆範圍</a>
+            </div>
+            <div class="svc__panel" role="tabpanel" id="svc-panel-4" aria-labelledby="svc-tab-4">
               <h3 class="svc__panel-title">客製開發</h3>
               <figure class="fig">
-                <div class="fig__frame"><img src="assets/img/figures/diagram-delivery.svg" alt="開發流程示意：訪談、報價，開發期間交付可操作版本並由客戶試用回饋，上線初期到院陪同，之後年度維護；原始碼在交付時一律移交。" width="1200" height="340" decoding="async"></div>
-                <figcaption><b>圖 4</b><span>開發流程示意</span></figcaption>
+                <div class="fig__frame"><img src="assets/img/figures/diagram-delivery.svg" alt="開發流程圖，依序為訪談、報價、開發、上線與年度維護。開發期間定期交付可操作版本供使用單位試用，上線初期到院陪同，原始碼於交付時移交。" width="1200" height="340" decoding="async"></div>
+                <figcaption><b>圖 5</b><span>開發流程示意</span></figcaption>
               </figure>
-              <p>醫療相關的院內系統、管理報表與 App。App 用 Flutter 或 Unity 開發，可以代辦 App Store 與 Google Play 上架。</p>
-              <ul class="svc__facts"><li>.NET・React・SQL Server・PostgreSQL</li><li>App｜Flutter・Unity</li></ul>
-              <a class="arrow-link" href="development.html">看客製開發</a>
+              <p>承接院內系統、管理報表與 App 開發，並可代辦 App 上架。</p>
+              <a class="arrow-link" href="development.html">查看開發項目與流程</a>
             </div>
           </div>
         </div>
@@ -172,18 +184,17 @@
       <div class="wrap split">
         <div class="split__rail"><p class="label">案例</p></div>
         <div>
-          <h2 class="section-title" id="featured-case-title">病理科不停工，系統分階段換上線</h2>
+          <h2 class="section-title" id="featured-case-title">醫學中心病理系統導入</h2>
           <div class="prose">
-            <p>這家醫學中心的病理作業，原本靠紙本和幾套分散的系統。檢體走到哪一站不容易追蹤，報告產製花時間，跨部門協作也多半靠人工聯繫。新系統必須在日常作業照常進行時導入，還要接上院內既有的 HIS 與 LIS。</p>
-            <p>我們先上線檢體管理，再逐步擴充報告產製與歸檔，並為科內人員安排教育訓練。</p>
+            <p>這家醫學中心原本用紙本搭配幾套分散的系統處理病理作業。檢體走到哪一站不容易追蹤，跨部門往來多半靠人工聯繫。</p>
+            <p>導入期間病理科照常作業。檢體管理先上線，再逐步擴充報告產製與歸檔。HIS 與 LIS 以 HL7 介接，並為科內人員安排教育訓練。</p>
           </div>
           <figure class="fig fig--wide">
-            <div class="fig__frame"><img src="assets/img/figures/case-pathology-rollout.svg" alt="分階段導入示意：第一階段上線檢體管理，第二階段加入報告產製，第三階段加入歸檔；病理科日常作業全程持續，院內 HIS 與 LIS 以 HL7 介接。" width="1200" height="470" decoding="async"></div>
-            <figcaption><b>圖 5</b><span>分階段導入示意</span></figcaption>
+            <div class="fig__frame"><img src="assets/img/figures/case-pathology-rollout.svg" alt="分階段導入示意圖。第一階段上線檢體管理，第二階段加入報告產製，第三階段加入歸檔。導入期間病理科日常作業照常進行，HIS 與 LIS 以 HL7 介接。" width="1200" height="470" decoding="async"></div>
+            <figcaption><b>圖 6</b><span>分階段導入示意</span></figcaption>
           </figure>
           <div class="btn-row" style="margin-top:32px">
             <a class="btn btn--arrow" href="cases/pathology-medical-center.html">看完整案例</a>
-            <a class="arrow-link" href="cases/index.html">全部六個案例</a>
           </div>
         </div>
       </div>
@@ -191,31 +202,31 @@
     <section class="section section--navy" id="how" aria-labelledby="how-title">
       <div class="wrap">
         <div class="section-head">
-          <div class="split__rail"><p class="label">做事方式</p></div>
+          <div class="split__rail"><p class="label">合作方式</p></div>
           <div>
-            <h2 class="section-title" id="how-title">合作時，您可以預期這幾件事</h2>
+            <h2 class="section-title" id="how-title">合作流程</h2>
           </div>
         </div>
         <ol class="steps steps--5 ruled">
-          <li><h3>先訪談，再報價</h3><p>先了解現行流程和想解決的問題，範圍清楚了才報價。</p></li>
-          <li><h3>定期交付可操作的版本</h3><p>開發期間定期給您可以實際操作的版本，邊試用邊調整。</p></li>
-          <li><h3>上線初期到院陪同</h3><p>新系統切換的初期，我們的人在現場。全台各地都可以到院。</p></li>
-          <li><h3>原始碼一律交付</h3><p>交付時，原始碼一併移交給您。</p></li>
-          <li><h3>年度維護合約</h3><p>上線後以年度合約維護，合約客戶在下班時間也有緊急聯絡管道。</p></li>
+          <li><h3>訪談後報價</h3><p>確認流程與待解問題後，依範圍報價。</p></li>
+          <li><h3>定期交付可操作版本</h3><p>使用單位在開發期間就能實際操作，試用後的意見用來調整下一版。</p></li>
+          <li><h3>上線初期到院陪同</h3><p>系統切換初期派人到院處理使用問題。</p></li>
+          <li><h3>交付原始碼</h3><p>適用於院內系統與客製專案。</p></li>
+          <li><h3>年度維護合約</h3><p>合約客戶在下班時間另有緊急聯絡管道。</p></li>
         </ol>
-        <p style="margin-top:32px"><a class="arrow-link" href="about.html#rules">每一項的細節</a></p>
+        <p style="margin-top:32px"><a class="arrow-link" href="about.html#rules">查看合作方式的完整說明</a></p>
       </div>
     </section>
     <section class="section" id="security" aria-labelledby="security-title">
       <div class="wrap split">
         <div class="split__rail"><p class="label">部署與資安</p></div>
         <div>
-          <h2 class="section-title" id="security-title">系統放在醫院裡</h2>
+          <h2 class="section-title" id="security-title">院內系統的部署與資安</h2>
           <ul class="keyfacts ruled">
-            <li><span class="keyfacts__k">部署</span><strong>院內主機</strong><p>系統裝在醫院自己的主機上，資料不出院。</p></li>
-            <li><span class="keyfacts__k">介接</span><strong>HL7 v2・FHIR</strong><p>沒有標準介面的舊系統，用資料庫直連或另寫 API。</p></li>
-            <li><span class="keyfacts__k">資安</span><strong>通過院方檢測</strong><p>系統通過醫院的資安檢測，並配合院方稽核，依要求提供文件與修正。</p></li>
-            <li><span class="keyfacts__k">服務範圍</span><strong>全台到院</strong><p>上線初期到院陪同，全台各地都可以。</p></li>
+            <li><span class="keyfacts__k">部署</span><strong>院內主機</strong><p>資料留在院內，不放雲端。</p></li>
+            <li><span class="keyfacts__k">介接</span><strong>HL7 v2・FHIR</strong><p>舊系統若沒有標準介面，改用資料庫直連或自訂 API。</p></li>
+            <li><span class="keyfacts__k">資安</span><strong>通過院方檢測</strong><p>院方稽核時，依要求提供文件並配合修正。</p></li>
+            <li><span class="keyfacts__k">服務範圍</span><strong>全台到院</strong><p>公司在高雄，合作過的醫院遍及北中南。</p></li>
           </ul>
         </div>
       </div>
@@ -224,7 +235,7 @@
       <div class="wrap split">
         <div class="split__rail"><p class="label">聯絡</p></div>
         <div>
-          <h2 id="closing-title">想先聊聊需求，直接寫信就可以</h2>
+          <h2 id="closing-title">專案洽詢</h2>
           <div class="closing__mail-row">
             <a class="closing__mail" href="mailto:contact@zltc-cloud.net">contact@zltc-cloud.net</a>
             <button class="copy-btn" type="button" data-copy="contact@zltc-cloud.net" hidden>複製信箱</button>
@@ -244,15 +255,15 @@
       <div class="site-footer__grid">
         <div class="site-footer__brand">
           <img src="assets/img/company-logos/logo-white-horizontal.png" alt="湛盧科技有限公司" width="200" height="57" loading="lazy">
-          <p>病理系統、病房生理監視數據平台，以及醫療相關的客製系統與 App 開發。</p>
+          <p>病理系統、病房生理監視數據平台、AI 預約客服系統，以及醫療相關的客製開發。</p>
         </div>
         <div>
           <h2>頁面</h2>
           <ul>
             <li><a href="pathology.html">病理系統</a></li>
-            <li><a href="monitoring.html">生理監視數據平台</a></li>
+            <li><a href="monitoring.html">病房生理監視數據平台</a></li>
+            <li><a href="dental-booking.html">AI 預約客服系統</a></li>
             <li><a href="development.html">客製開發</a></li>
-            <li><a href="cases/index.html">案例</a></li>
             <li><a href="about.html">關於</a></li>
             <li><a href="contact.html">聯絡我們</a></li>
           </ul>
